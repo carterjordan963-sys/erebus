@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules/
+backups/
+logs/
+*.log
+data/*.db
+data/*.db-shm
+data/*.db-wal
+.DS_Store
+dist/
+
+# local scratch copies
+_erebus-local-fixes/
+6.0.4-vendor-upload/
